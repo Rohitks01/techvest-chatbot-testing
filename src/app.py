@@ -117,7 +117,8 @@ st.markdown("""
 
 # Sidebar
 with st.sidebar:
-    st.image("https://via.placeholder.com/200x80/667eea/ffffff?text=TechVest", use_container_width=True)
+    st.markdown("### 🤖 TechVest Chatbot")
+    st.markdown("---")
     
     st.markdown("### 📊 Session Info")
     st.info(f"**Session ID:** `{st.session_state.session_id[:8]}...`")
